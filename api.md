@@ -45,9 +45,53 @@ jwt.auth
 --------
 auth
 
-request
--------
+request.referer
+---------------
+the http referer
 
+request.form
+------------
+table of form post data
+
+request.body
+------------
+raw post body
+
+request.query
+-------------
+table of query string
+
+request.querystring
+-------------------
+raw query string
+
+request.method
+--------------
+the HTTP method
+
+request.remote_addr
+-------------------
+the user ip
+
+request.scheme
+--------------
+http or https
+
+request.port
+------------
+the server port
+
+request.server_addr
+-------------------
+the server ip
+
+request.path
+------------
+the uri path
+
+request.headers
+---------------
+table of headers
 
 utils.trim
 ----------
